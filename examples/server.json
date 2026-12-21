@@ -1,0 +1,16 @@
+{
+  "listen": "0.0.0.0:8443",
+  "ws_listen": "127.0.0.1:8080",
+  "cert": "examples/cert.pem",
+  "key": "examples/key.pem",
+  "ws_path": "/assets/ws",
+  "decoy_root": "./examples/decoy",
+  "users": [
+    {
+      "name": "me",
+      "key_id": "REPLACE_WITH_KEYGEN_KEY_ID",
+      "psk": "REPLACE_WITH_KEYGEN_PSK"
+    }
+  ],
+  "dial_timeout": "10s"
+}

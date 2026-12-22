@@ -1,7 +1,0 @@
-/parvaz
-/parvaz-data/
-.freebuff/
-*.test
-.DS_Store
-/examples/*.pem
-/examples/*.local.json

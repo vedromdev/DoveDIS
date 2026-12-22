@@ -1,5 +1,11 @@
 # PingPulse
 
+> **Disclaimer.** This app does not extract any data from the user. The only data
+> that is used is the data produced when you run a speed test, a DNS lookup, a
+> ping or any other test. That data goes only to the service provider that runs
+> that service (for example the speed-test or DNS server you chose). It is not
+> sent to me personally.
+
 [![Platform](https://img.shields.io/badge/platform-macOS%2014%2B-blue)](https://github.com/vedromdev/DoveDIS)
 [![Swift](https://img.shields.io/badge/Swift-5-orange)](https://swift.org)
 [![DIS](https://img.shields.io/badge/DIS-v2.0-8FA8C8)](https://github.com/vedromdev/DoveDIS)
